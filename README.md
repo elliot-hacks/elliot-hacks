@@ -43,7 +43,6 @@ A multi-tenant ERP for construction companies that I designed, built and deploye
  
 - **Bachelor's Degree in Cyber Security**, Institute of Accountancy Arusha (2024)
 - **INE Certified Cloud Associate (ICCA)**
-- **HTB Certified Penetration Testing Specialist (CPTS)**, in progress
 - **TCRA Cyber Champions 2023**, participant in Tanzania's national cybersecurity competition
 - Hack The Box labs and bug bounty research
  
